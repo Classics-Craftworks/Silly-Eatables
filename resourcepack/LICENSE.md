@@ -2,7 +2,7 @@
 
 **Copyright (c) 2026 Classic36. Effective December 18, 2026.**
 
-It's perfectly fine to use, modify, and share this resource pack for the betterment of the community, as long as you follow these terms.
+You can use, modify, and share this resource pack, as long as you follow these terms.
 
 ## Section 1 - Terms
 
