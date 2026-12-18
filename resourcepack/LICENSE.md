@@ -53,6 +53,8 @@ If you're unsure whether something is allowed, or want to use the resource pack 
 ---
 
 **Creator:** Classic36
+
 **Official Downloads:**
     - https://modrinth.com/resourcepack/silly-eatables-resources
+
 **Contact:** licensing@classicscraftworks.co.uk

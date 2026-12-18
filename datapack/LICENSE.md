@@ -59,7 +59,9 @@ If you're unsure whether something is allowed, or want to use the pack/mod in a 
 ---
 
 **Creator:** Classic36
+
 **Official Downloads:**
     - https://modrinth.com/datapack/silly-eatables
     - https://www.spigotmc.org/resources/silly-eatables.116362
+
 **Contact:** licensing@classicscraftworks.co.uk
