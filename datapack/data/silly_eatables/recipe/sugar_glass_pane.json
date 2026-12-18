@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " S ",
+        "SGS",
+        " S "
+    ],
+    "key": {
+        "S": "minecraft:sugar",
+        "G": "minecraft:glass_pane"
+    },
+    "result": {
+        "id": "minecraft:glass_pane",
+        "count": 1,
+        "components": {
+            "minecraft:food": {
+                "nutrition": 1,
+                "saturation": 0.5,
+                "can_always_eat": false
+            },
+            "minecraft:consumable": {
+                "consume_seconds": 0.8,
+                "animation": "eat",
+                "sound": "entity.generic.eat",
+                "has_consume_particles": true
+            },
+            "minecraft:custom_model_data": { "strings": ["silly_eatables:sugar_glass_pane"] },
+            "minecraft:item_name": "Sugar Glass Pane"
+        }
+    }
+}

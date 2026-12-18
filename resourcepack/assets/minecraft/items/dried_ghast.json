@@ -1,0 +1,20 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "silly_eatables:dried_ghast",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "silly_eatables:item/dried_ghast"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/dried_ghast_hydration_0"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "silly_eatables:item/moldy_block_of_beans"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "MMM",
+        "SDS",
+        "WWW"
+    ],
+    "key": {
+        "M": "minecraft:milk_bucket",
+        "S": "minecraft:sugar",
+        "W": "minecraft:wheat",
+        "D": "minecraft:dirt"
+    },
+    "result": {
+        "id": "minecraft:dirt",
+        "count": 1,
+        "components": {
+            "minecraft:food": {
+                "nutrition": 5,
+                "saturation": 3.0,
+                "can_always_eat": false
+            },
+            "minecraft:consumable": {
+                "consume_seconds": 2.4,
+                "animation": "eat",
+                "sound": "entity.generic.eat",
+                "has_consume_particles": true
+            },
+            "minecraft:custom_model_data": { "strings": ["silly_eatables:dirt_cake"] },
+            "minecraft:item_name": "Dirt Cake"
+        }
+    }
+}
