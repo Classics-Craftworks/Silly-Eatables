@@ -27,9 +27,15 @@ Silly Eatables, available as a data pack and a Fabric, Quilt, Forge & NeoForge m
 
 Check out the [Food Recipes](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Food-Recipes) page on the wiki for a full list, which also includes additional information such as Nutrition and Saturation values!
 
-There is also an [optional resource pack](https://modrinth.com/resourcepack/silly-eatables-resources) that adds some new textures to the silly food items.
+## Optional Resource Pack
 
-## Versions
+**The resource pack is currently in alpha.** The pack's models are in place, but textures are still being added, so some foods may show a missing texture for now.
+
+Silly Eatables Resources adds custom item textures for the foods added by Silly Eatables. Without this pack, each food looks like the vanilla item it's made from, such as a Dirt Block or a Cookie. With it, every food gets its own look, and everything else in the game stays vanilla.
+
+This resource pack requires Silly Eatables in order to function.
+
+## Compatibility
 
 | Minecraft Version | Data Pack Version | Mod Version | Resource Pack Version |
 | :--: | :--: | :--: | :--: |
@@ -37,7 +43,7 @@ There is also an [optional resource pack](https://modrinth.com/resourcepack/sill
 | 26.3 - 26.4.1 | [v5.1.0](https://modrinth.com/datapack/silly-eatables/version/v5.1.0) | [v5.1.0+mod](https://modrinth.com/datapack/silly-eatables/version/v5.1.0+mod) | N/A |
 | 1.21.9 - 26.2 | [v4.3.1](https://modrinth.com/datapack/silly-eatables/version/v4.3.1) | [v4.3.1+mod](https://modrinth.com/datapack/silly-eatables/version/v4.3.1+mod) | N/A |
 
-Older versions and snapshots can be found [here on GitHub](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Versions). Data pack/mod versions can be found on Modrinth [here](https://modrinth.com/datapack/silly-eatables/versions) and resource pack versions can be found on Modrinth [here](https://modrinth.com/resourcepack/silly-eatables-resources/versions) .
+Older versions and snapshots can be found [here on GitHub](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Versions). Data pack/mod versions can be found on Modrinth [here](https://modrinth.com/datapack/silly-eatables/versions) and resource pack versions can be found on Modrinth [here](https://modrinth.com/resourcepack/silly-eatables-resources/versions).
 
 > [!IMPORTANT]
 > Make sure you download the correct version that matches your Minecraft version and mod loader if you are using Fabric or Forge. Please note that **[Fabric API](https://modrinth.com/mod/fabric-api) is required to run the Fabric/Quilt mod version** of Silly Eatables.
