@@ -1,60 +1,44 @@
 # Silly Eatables Resources Usage License
 
-**Copyright (c) 2026 Classic36. All Rights Reserved.**
+**Copyright (c) 2026 Classic36. Effective December 18, 2026.**
 
-**Effective December 18, 2026**
-
-You're welcome to use this resource pack, modify it, and share it within the limits outlined below.
+It's perfectly fine to use, modify, and share this resource pack for the betterment of the community, as long as you follow these terms.
 
 ## Section 1 - Terms
 
-### What you're allowed to do
+**You cannot:**
 
-- **Personal Use:** Download, use, modify, and share the resource pack privately with friends.
-- **Servers:** Use the resource pack, original or modified, on private and public Minecraft servers.
-- **Modpacks:** Include the resource pack in freely available modpacks on platforms such as Modrinth and CurseForge, provided you give credit and link to the official download page.
-- **Forks & Modifications:** Modify, remix, adapt, and publicly distribute your own versions of the resource pack, even if heavily modified. Just make sure to credit the original creator and link back to the original project.
-- **Content Creation:** Feature the resource pack in videos, livestreams, screenshots, and other content, including monetized content. Attribution is appreciated but not required for content creation, provided the resource pack is not presented as your own work.
+- redistribute the resource pack as it is, without proper modification and/or additions.
+- sell the resource pack, or restrict access to it through donations and/or a paywall.
+- distribute the resource pack without appropriate credit (see Section 2).
+- present the resource pack as your own work, or imply it is official or endorsed by the creator.
 
-### What you're NOT allowed to do
+**You can:**
 
-- **Unmodified Reuploads:** Reupload or redistribute the original resource pack, or versions with only trivial changes, as a standalone project. This includes unofficial mirrors and alternative download pages. Genuine forks and substantially modified versions are permitted under Section 1.
-- **Commercial Resale:** Sell the resource pack, charge for access to it, or put it behind a paywall.
-- **Paid Modpacks:** Include the resource pack in paid modpacks or modpacks that require payment or a subscription to access.
-- **Plagiarism:** Claim the original resource pack, or any of its original assets, as your own work.
-- **Misrepresentation:** Present unofficial versions as official releases or imply that they're endorsed by the original creator.
+- use the resource pack on any server or world, including monetized servers, as long as the resource pack itself is not sold or paywalled.
+- feature the resource pack in videos, streams, and other content, including monetized content.
+- distribute your own modified version, or include the resource pack in a modpack, world, or server pack, as long as:
+  - it includes proper modification and/or additions,
+  - it is free to use for the community, and
+  - you have appropriately credited Silly Eatables Resources.
 
-## Section 2 - Attribution & Credits
+## Section 2 - Credits
 
-Whenever attribution is required under this license, credit must be reasonably visible and accessible. The following format should be used where possible:
+Include the following on all main publishing platforms you use (Modrinth, CurseForge, etc.):
 
-- Silly Eatables Resources by Classic36
-    - Modrinth page: https://modrinth.com/resourcepack/silly-eatables-resources
+```
+Credits:
+Silly Eatables Resources by Classic36: https://modrinth.com/resourcepack/silly-eatables-resources
+```
 
-For modified versions, the following additional notice is recommended:
+## Section 3 - General
 
-- Modified version of Silly Eatables Resources, originally created by Classic36
-    - Modrinth page: https://modrinth.com/resourcepack/silly-eatables-resources
+- **Official sources:** The only official sources are
+  - https://modrinth.com/resourcepack/silly-eatables-resources
+  - https://github.com/Classics-Craftworks/Silly-Eatables
 
-Attribution must:
-
-- Clearly identify the original creator, Classic36.
-- Include a working link to the official project or download page.
-- Make it reasonably clear which material is original and which has been modified.
-
-Modifying or redistributing this resource pack does not grant ownership of the original work or imply endorsement by the original creator.
-
-## Section 3 - Enquiries
-
-### Enquiries
-
-If you're unsure whether something is allowed, or want to use the resource pack in a way not covered here, please send an email to licensing@classicscraftworks.co.uk.
-
----
-
-**Creator:** Classic36
-
-**Official Downloads:**
-    - https://modrinth.com/resourcepack/silly-eatables-resources
-
-**Contact:** licensing@classicscraftworks.co.uk
+  Copies elsewhere are unofficial.
+- **Termination:** Your rights under this license end automatically if you breach these terms.
+- **No warranty:** The resource pack is provided "as is", without warranty of any kind. To the fullest extent permitted by law, the creator and contributors are not liable for any claim or damages, including world corruption or data loss.
+- **Not an official Minecraft product:** This resource pack is not approved by or associated with Mojang or Microsoft.
+- **Enquiries:** licensing@classicscraftworks.co.uk
