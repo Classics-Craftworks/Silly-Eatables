@@ -13,7 +13,7 @@ Silly Eatables is only available on the platforms listed below. Please be aware 
 
 **Resource Pack**
 
-[![](https://img.shields.io/modrinth/dt/AMZruzFM?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/datapack/silly-eatables/)
+[![](https://img.shields.io/modrinth/dt/YdYAAtUm?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/resourcepack/silly-eatables-resources/)
 
 ## Overview
 
