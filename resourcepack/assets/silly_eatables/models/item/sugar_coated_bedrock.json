@@ -1,6 +1,9 @@
 {
-    "parent": "minecraft:item/generated",
+    "parent": "minecraft:block/cube_bottom_top",
     "textures": {
-        "layer0": "silly_eatables:item/sugar_coated_bedrock"
+        "top": "silly_eatables:block/sugar_coated_bedrock_top",
+        "side": "silly_eatables:block/sugar_coated_bedrock_side",
+        "bottom": "silly_eatables:block/sugar_coated_bedrock_bottom",
+        "particle": "silly_eatables:block/sugar_coated_bedrock_side"
     }
 }
