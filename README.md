@@ -39,7 +39,7 @@ This resource pack requires Silly Eatables in order to function.
 
 | Minecraft Version | Data Pack Version | Mod Version | Resource Pack Version |
 | :--: | :--: | :--: | :--: |
-| 26.3 - 26.4.1 | [v6.0.0-alpha.1](https://github.com/Classics-Craftworks/Silly-Eatables/releases/tag/v6.0.0-alpha.1) | Coming Soon | [v6.0.0-alpha.1](https://modrinth.com/resourcepack/silly-eatables-resources/version/v6.0.0-alpha.1)
+| 26.3 - 26.4.1 | [v6.0.0-alpha.1](https://github.com/Classics-Craftworks/Silly-Eatables/releases/tag/v6.0.0-alpha.1) | Coming Soon | [v6.0.0-alpha.2](https://modrinth.com/resourcepack/silly-eatables-resources/version/v6.0.0-alpha.2)
 | 26.3 - 26.4.1 | [v5.1.0](https://modrinth.com/datapack/silly-eatables/version/v5.1.0) | [v5.1.0+mod](https://modrinth.com/datapack/silly-eatables/version/v5.1.0+mod) | N/A |
 | 1.21.9 - 26.2 | [v4.3.1](https://modrinth.com/datapack/silly-eatables/version/v4.3.1) | [v4.3.1+mod](https://modrinth.com/datapack/silly-eatables/version/v4.3.1+mod) | N/A |
 
