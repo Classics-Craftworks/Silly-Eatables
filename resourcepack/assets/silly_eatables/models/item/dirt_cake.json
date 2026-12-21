@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+        "top": "silly_eatables:block/dirt_cake_top",
+        "side": "silly_eatables:block/dirt_cake_side",
+        "bottom": "silly_eatables:block/dirt_cake_bottom",
+        "particle": "silly_eatables:block/dirt_cake_side"
+    }
+}

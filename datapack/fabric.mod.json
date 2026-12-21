@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "silly_eatables",
+	"version": "6.0.0-beta",
+	"name": "Silly Eatables",
+	"description": "Eat things you shouldn't with these silly food recipes!",
+	"authors": [
+		"Classic36"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/datapack/silly-eatables",
+		"sources": "https://github.com/Classics-Craftworks/Silly-Eatables",
+		"issues": "https://github.com/Classics-Craftworks/Silly-Eatables/issues"
+	},
+
+	"license": "MIT",
+	"icon": "pack.png",
+	"environment": "*",
+	"depends": {
+		"fabric-resource-loader-v1": "*",
+		"minecraft": ">=26.3 <27.1"
+  }
+}

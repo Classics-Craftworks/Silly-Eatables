@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+            "minecraft:apple"
+    ],
+    "result": {
+        "id": "minecraft:apple",
+        "count": 1,
+        "components": {
+            "minecraft:custom_model_data": { "strings": ["silly_eatables:mango"] },
+            "minecraft:item_name": "\"Mango\""
+        }
+    }
+}

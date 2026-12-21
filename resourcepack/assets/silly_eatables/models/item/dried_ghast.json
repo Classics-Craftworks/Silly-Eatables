@@ -1,0 +1,13 @@
+{
+    "parent": "minecraft:block/dried_ghast",
+    "textures": {
+        "north": "silly_eatables:block/dried_ghast_north",
+        "east": "silly_eatables:block/dried_ghast_east",
+        "south": "silly_eatables:block/dried_ghast_south",
+        "west": "silly_eatables:block/dried_ghast_west",
+        "top": "silly_eatables:block/dried_ghast_top",
+        "bottom": "silly_eatables:block/dried_ghast_bottom",
+        "tentacles": "silly_eatables:block/dried_ghast_tentacles",
+        "particle": "silly_eatables:block/dried_ghast_north"
+    }
+}

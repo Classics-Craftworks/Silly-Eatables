@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+        "top": "silly_eatables:block/sugar_coated_obsidian_top",
+        "side": "silly_eatables:block/sugar_coated_obsidian_side",
+        "bottom": "silly_eatables:block/sugar_coated_obsidian_bottom",
+        "particle": "silly_eatables:block/sugar_coated_obsidian_side"
+    }
+}

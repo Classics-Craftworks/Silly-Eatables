@@ -1,0 +1,34 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "silly_eatables:baked_bean",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "silly_eatables:item/baked_bean"
+                }
+            },
+            {
+                "when": "silly_eatables:cursed_bean",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "silly_eatables:item/cursed_bean"
+                }
+            },
+            {
+                "when": "silly_eatables:magic_bean",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "silly_eatables:item/magic_bean"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/copper_nugget"
+        }
+    }
+}

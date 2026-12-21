@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "silly_eatables:item/scoop_of_ice_cream"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "silly_eatables:block/moldy_block_of_beans"
+    }
+}
