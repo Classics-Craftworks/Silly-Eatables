@@ -11,7 +11,7 @@ Silly Eatables is only available on the platforms listed below. Please be aware 
 [![](https://img.shields.io/modrinth/dt/AMZruzFM?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/datapack/silly-eatables/)
 [![](https://img.shields.io/spiget/downloads/116362?label=SpigotMC&style=for-the-badge&color=ED8106&logo=spigotmc)](https://www.spigotmc.org/resources/silly-eatables.116362/)
 
-**Resource Pack**
+**Resource Pack - COMING SOON**
 
 [![](https://img.shields.io/modrinth/dt/YdYAAtUm?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/resourcepack/silly-eatables-resources/)
 
@@ -27,9 +27,9 @@ Silly Eatables, available as a data pack and a Fabric, Quilt, Forge & NeoForge m
 
 Check out the [Food Recipes](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Food-Recipes) page on the wiki for a full list, which also includes additional information such as Nutrition and Saturation values!
 
-## Optional Resource Pack
+## Optional Resource Pack - COMING SOON
 
-**The resource pack is currently in alpha.** The pack's models are in place, but textures are still being added, so some foods may show a missing texture for now.
+**The resource pack is currently in alpha.** The pack's models are in place, but textures are still being added. It will be available on Modrinth in the near future.
 
 Silly Eatables Resources adds custom item textures for the foods added by Silly Eatables. Without this pack, each food looks like the vanilla item it's made from, such as a Dirt Block or a Cookie. With it, every food gets its own look, and everything else in the game stays vanilla.
 
