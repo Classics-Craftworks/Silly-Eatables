@@ -1,6 +1,6 @@
 # Silly Eatables Usage License
 
-**Copyright (c) 2024-2027 Classic36. Effective January 1, 2027.**
+**Copyright (c) 2024-2026 Classic36. Effective December 21, 2026.**
 
 You can use, modify, and share this pack/mod, as long as you follow these terms.
 
@@ -41,6 +41,6 @@ Better Unpackables by Classic36: https://modrinth.com/datapack/silly-eatables
   Copies elsewhere are unofficial.
 - **Termination:** Your rights under this license end automatically if you breach these terms.
 - **No warranty:** The pack/mod is provided "as is", without warranty of any kind. To the fullest extent permitted by law, the creator and contributors are not liable for any claim or damages, including world corruption or data loss.
-- **Older versions:** Releases published before January 1, 2027 remain under the MIT License.
+- **Older versions:** Releases published before December 21, 2027 remain under the MIT License.
 - **Not an official Minecraft product:** This pack/mod is not approved by or associated with Mojang or Microsoft.
 - **Enquiries:** licensing@classicscraftworks.co.uk
