@@ -41,7 +41,7 @@ body:
       label: Resource Pack Version
       description: Which version of Silly Eatables Resources are you using? If it's not listed, please consider updating! Skip this if you're not using the resource pack.
       options:
-        - v6.0.0-alpha.2
+        - v6.0.0-alpha.3
     validations:
       required: false
   - type: input
