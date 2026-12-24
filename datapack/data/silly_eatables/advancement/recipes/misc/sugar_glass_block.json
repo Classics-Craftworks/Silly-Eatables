@@ -6,22 +6,12 @@
         ]
     },
     "criteria": {
-        "has_glass_block": {
+        "has_glass": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
                         "items": "minecraft:glass"
-                    }
-                ]
-            }
-        },
-        "has_sugar": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:sugar"
                     }
                 ]
             }
@@ -35,8 +25,7 @@
     },
     "requirements": [
         [
-            "has_glass_block",
-            "has_sugar",
+            "has_glass",
             "has_recipe"
         ]
     ]

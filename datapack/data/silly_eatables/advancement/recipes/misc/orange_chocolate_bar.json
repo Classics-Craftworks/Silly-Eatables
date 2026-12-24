@@ -6,42 +6,12 @@
         ]
     },
     "criteria": {
-        "has_resin_brick": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:resin_brick"
-                    }
-                ]
-            }
-        },
-        "has_sugar": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:sugar"
-                    }
-                ]
-            }
-        },
         "has_cocoa_beans": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
                         "items": "minecraft:cocoa_beans"
-                    }
-                ]
-            }
-        },
-        "has_milk": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:milk_bucket"
                     }
                 ]
             }
@@ -55,10 +25,7 @@
     },
     "requirements": [
         [
-            "has_resin_brick",
-            "has_sugar",
             "has_cocoa_beans",
-            "has_milk",
             "has_recipe"
         ]
     ]

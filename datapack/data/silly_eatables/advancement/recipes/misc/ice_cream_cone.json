@@ -6,17 +6,7 @@
         ]
     },
     "criteria": {
-        "has_sugar": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:sugar"
-                    }
-                ]
-            }
-        },
-        "has_dripstone": {
+        "has_pointed_dripstone": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
@@ -35,8 +25,7 @@
     },
     "requirements": [
         [
-            "has_sugar",
-            "has_dripstone",
+            "has_pointed_dripstone",
             "has_recipe"
         ]
     ]

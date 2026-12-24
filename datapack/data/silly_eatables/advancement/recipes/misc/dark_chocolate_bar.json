@@ -6,26 +6,6 @@
         ]
     },
     "criteria": {
-        "has_nether_brick": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:nether_brick"
-                    }
-                ]
-            }
-        },
-        "has_sugar": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:sugar"
-                    }
-                ]
-            }
-        },
         "has_cocoa_beans": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -45,8 +25,6 @@
     },
     "requirements": [
         [
-            "has_nether_brick",
-            "has_sugar",
             "has_cocoa_beans",
             "has_recipe"
         ]

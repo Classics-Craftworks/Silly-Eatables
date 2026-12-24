@@ -6,32 +6,12 @@
         ]
     },
     "criteria": {
-        "has_sugar": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:sugar"
-                    }
-                ]
-            }
-        },
         "has_snowball": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
                         "items": "minecraft:snowball"
-                    }
-                ]
-            }
-        },
-        "has_milk": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:milk_bucket"
                     }
                 ]
             }
@@ -45,9 +25,7 @@
     },
     "requirements": [
         [
-            "has_sugar",
             "has_snowball",
-            "has_milk",
             "has_recipe"
         ]
     ]
