@@ -1,6 +1,6 @@
 {
     "parent": "minecraft:block/cube_all",
     "textures": {
-        "all": "silly_eatables:block/sugar_glass_block"
+        "all": "silly_eatables:block/sugar_glass"
     }
 }
