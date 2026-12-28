@@ -33,7 +33,9 @@ Check out the [Food Recipes](https://github.com/Classics-Craftworks/Silly-Eatabl
 
 Silly Eatables Resources adds custom item textures for the foods added by Silly Eatables. Without this pack, each food looks like the vanilla item it's made from, such as a Dirt Block or a Cookie. With it, every food gets its own look, and everything else in the game stays vanilla.
 
-This resource pack requires Silly Eatables in order to function.
+**This resource pack requires Silly Eatables in order to function.**
+
+Check out [the wiki](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Optional-Resource-Pack) for a look at the texture changes.
 
 ## Compatibility
 
