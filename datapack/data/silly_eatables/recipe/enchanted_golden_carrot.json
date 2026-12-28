@@ -16,7 +16,7 @@
             "minecraft:food": {
                 "nutrition": 6,
                 "saturation": 14.4,
-                "can_always_eat": false
+                "can_always_eat": true
             },
             "minecraft:consumable": {
                 "consume_seconds": 1.6,
