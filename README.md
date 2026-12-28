@@ -11,7 +11,7 @@ Silly Eatables is only available on the platforms listed below. Please be aware 
 [![](https://img.shields.io/modrinth/dt/AMZruzFM?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/datapack/silly-eatables/)
 [![](https://img.shields.io/spiget/downloads/116362?label=SpigotMC&style=for-the-badge&color=ED8106&logo=spigotmc)](https://www.spigotmc.org/resources/silly-eatables.116362/)
 
-**Resource Pack - COMING SOON**
+**Resource Pack**
 
 [![](https://img.shields.io/modrinth/dt/YdYAAtUm?label=Modrinth&style=for-the-badge&color=00AF5C&logo=modrinth)](https://modrinth.com/resourcepack/silly-eatables-resources/)
 
@@ -29,9 +29,7 @@ In v6.0.0-beta.2 or newer, use the `/function silly_eatables:give_all` command t
 
 Check out the [Food Recipes](https://github.com/Classics-Craftworks/Silly-Eatables/wiki/Food-Recipes) page on the wiki for a full list, which also includes additional information such as Nutrition and Saturation values!
 
-## Optional Resource Pack - COMING SOON
-
-**The resource pack is currently in alpha.** The pack's models are in place, but textures are still being added. It will be available on Modrinth in the near future.
+## Optional Resource Pack
 
 Silly Eatables Resources adds custom item textures for the foods added by Silly Eatables. Without this pack, each food looks like the vanilla item it's made from, such as a Dirt Block or a Cookie. With it, every food gets its own look, and everything else in the game stays vanilla.
 
@@ -41,7 +39,7 @@ This resource pack requires Silly Eatables in order to function.
 
 | Minecraft Version | Data Pack Version | Mod Version | Resource Pack Version |
 | :--: | :--: | :--: | :--: |
-| 26.3 - 26.4.1 | [v6.0.0-beta.3](https://modrinth.com/datapack/silly-eatables/version/v6.0.0-beta.3) | Coming Soon | Coming Soon
+| 26.3 - 26.4.1 | [v6.0.0-beta.3](https://modrinth.com/datapack/silly-eatables/version/v6.0.0-beta.3) | Coming Soon | [v6.0.0-beta.1](https://modrinth.com/resourcepack/silly-eatables-resources/version/v6.0.0-beta.1)
 | 26.3 - 26.4.1 | [v5.1.0](https://modrinth.com/datapack/silly-eatables/version/v5.1.0) | [v5.1.0+mod](https://modrinth.com/datapack/silly-eatables/version/v5.1.0+mod) | N/A |
 | 1.21.9 - 26.2 | [v4.3.1](https://modrinth.com/datapack/silly-eatables/version/v4.3.1) | [v4.3.1+mod](https://modrinth.com/datapack/silly-eatables/version/v4.3.1+mod) | N/A |
 
