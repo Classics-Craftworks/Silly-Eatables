@@ -1,32 +1,40 @@
 {
-    "parent": "minecraft:recipes/root",
-    "rewards": {
-        "recipes": [
-            "silly_eatables:baked_bean"
-        ]
-    },
-    "criteria": {
-        "has_gold_nugget": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:gold_nugget"
-                    }
-                ]
-            }
-        },
-        "has_recipe": {
-            "trigger": "minecraft:recipe_unlocked",
-            "conditions": {
-                "recipes": "silly_eatables:baked_bean"
-            }
-        }
-    },
-    "requirements": [
-        [
-            "has_gold_nugget",
-            "has_recipe"
-        ]
-    ]
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"silly_eatables:baked_bean",
+			"silly_eatables:baked_bean_from_smoking"
+		]
+	},
+	"criteria": {
+		"has_gold_nugget": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:gold_nugget"
+					}
+				]
+			}
+		},
+		"has_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipes": "silly_eatables:baked_bean"
+			}
+		},
+		"has_smoking_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipes": "silly_eatables:baked_bean_from_smoking"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_gold_nugget",
+			"has_recipe",
+			"has_smoking_recipe"
+		]
+	]
 }
