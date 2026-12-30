@@ -1,6 +1,6 @@
 {
 	"type": "minecraft:smelting",
-	"ingredient": "minecraft:gold_nugget",
+	"ingredient": "minecraft:copper_nugget",
     "result": {
         "id": "minecraft:copper_nugget",
         "count": 1,

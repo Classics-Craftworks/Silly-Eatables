@@ -7,12 +7,12 @@
 		]
 	},
 	"criteria": {
-		"has_gold_nugget": {
+		"has_copper_nugget": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:gold_nugget"
+						"items": "minecraft:copper_nugget"
 					}
 				]
 			}
@@ -32,7 +32,7 @@
 	},
 	"requirements": [
 		[
-			"has_gold_nugget",
+			"has_copper_nugget",
 			"has_recipe",
 			"has_smoking_recipe"
 		]
