@@ -28,7 +28,7 @@ body:
       label: Data Pack/Mod Version
       description: Which version of Silly Eatables are you using? If it's not listed, please consider updating!
       options:
-        - v6.0.0-beta.4
+        - v6.0.0-pre.1
         - v5.1.0
         - v5.1.0+mod
         - v5.0.0
@@ -41,7 +41,7 @@ body:
       label: Resource Pack Version
       description: Which version of Silly Eatables Resources are you using? If it's not listed, please consider updating! Skip this if you're not using the resource pack.
       options:
-        - v6.0.0-beta.1
+        - v6.0.0-pre.1
     validations:
       required: false
   - type: input
