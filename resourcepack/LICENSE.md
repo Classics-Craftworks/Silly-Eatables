@@ -1,6 +1,6 @@
 # Silly Eatables Resources Usage License
 
-**Copyright (c) 2026 Classic36. Effective December 18, 2026.**
+**Copyright (c) 2026-2027 Classic36. Effective December 18, 2026.**
 
 You can use, modify, and share this resource pack, as long as you follow these terms.
 
